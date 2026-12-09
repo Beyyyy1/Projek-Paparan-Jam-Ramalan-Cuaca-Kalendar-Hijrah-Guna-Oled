@@ -15,8 +15,8 @@
 #include <Adafruit_SSD1306.h>
 
 // ====== UBAH DI SINI ======
-const char* WIFI_SSID = "ShamrinIsmail_2.4GHz@unifi";
-const char* WIFI_PASS = "940308abc";
+const char* WIFI_SSID = "NAMA_WIFI";
+const char* WIFI_PASS = "PASSWORD_WIFI";
 const long  GMT_OFFSET = 8 * 3600;   // Malaysia GMT+8
 const float LAT = 5.8089; // Tanah Merah, Kelantan
 const float LON = 102.1471; // Tanah Merah, Kelantan
